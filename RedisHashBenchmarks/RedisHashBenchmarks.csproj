@@ -5,7 +5,7 @@
     <TargetFramework>netcoreapp2.0</TargetFramework>
     <AssemblyName>RedisHashBenchmarks</AssemblyName>
     <RootNamespace>RedisHashBenchmarks</RootNamespace>
-    <Configurations>Debug;Release;Release at Work;Release_at_Work</Configurations>
+    <Configurations>Debug;Release</Configurations>
   </PropertyGroup>
 
   <ItemGroup>
